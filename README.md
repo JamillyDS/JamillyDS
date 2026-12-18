@@ -57,12 +57,12 @@ Aqui, quero destacar aplicações que representem minha evolução técnica, min
 - **Destaque:** Projeto de um desafio que retirei do Front-End Mentor, para melhorar minhas habilidades.
 - **Links:** [Repositório](https://github.com/JamillyDS/Grid_lading_page) · [Demonstração](https://jamillyds.github.io/Grid_lading_page/)
 
-**Projeto 2 — TODO_APP**
+**Projeto 2 — Descubra sua Miku**
 
-- **Objetivo:** Projeto Full-Stack simples com foco em desenvolver informações de tecnologias que funcionam tanto no Back quanto no Front.
-- **Tecnologias:** Vite, React, HTML, CSS, Tailwind-CSS, Node.js, PhP, Prisma, Drizzle.
-- **Destaque:** TODO simples focado no aprendizado e desenvolvimento de tecnologias Full-Stack.
-- **Links:** [Explorar projetos no GitHub](https://github.com/JamillyDS/TODO-APP)
+- **Objetivo:** Projeto que testa e desenvolve os fundamentos do js, queria um projeto mais descontraido e com bastante humor, e programei este site para me divertir.
+- **Tecnologias:** HTML5, CSS3 e JavaScript.
+- **Destaque:** Fundamentos do JavaScript, como: funções, manipulação de DOM, Array e ETC.
+- **Links:** [Explorar projetos no GitHub](https://github.com/JamillyDS/Descubra-a-Miku-Voc-Web-site)
 
 **Projeto 3 - Study-Roadme-writings.dev**
 
